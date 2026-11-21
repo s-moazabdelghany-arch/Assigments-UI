@@ -1,0 +1,1 @@
+Optional local laptop images can be placed in this folder. Current demo records use illustrative image URLs.
