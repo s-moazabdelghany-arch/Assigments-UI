@@ -1,0 +1,2 @@
+import * as React from 'react';
+export default class ErrorBoundary extends React.Component { constructor(props) { super(props); this.state = { failed: false }; } static getDerivedStateFromError() { return { failed: true }; } render() { return this.state.failed ? <main className="error-screen"><h1>Something went wrong</h1><p>Your saved trip is still stored on this device.</p><button onClick={() => this.setState({ failed: false })}>Try again</button></main> : this.props.children; } }

@@ -1,0 +1,3 @@
+import * as React from 'react';
+import DayColumn from './DayColumn.jsx';
+export default function ItineraryBoard({ days, currency, query, tags, handlers }) { return <div className="board">{days.filter((d) => !d.archived).map((day) => <DayColumn key={day.id} day={day} currency={currency} query={query} tags={tags} onRename={(title) => handlers.rename(day.id, title)} onArchive={() => handlers.archive(day.id)} onAdd={() => handlers.add(day.id)} onEdit={handlers.edit} onDelete={handlers.remove} onDragStart={handlers.dragStart} onDrop={handlers.drop} onMove={handlers.move} onDropCard={handlers.dropCard} />)}</div>; }
